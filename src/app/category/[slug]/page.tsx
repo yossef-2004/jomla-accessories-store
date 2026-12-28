@@ -5,6 +5,7 @@ import { CATEGORIES, categoryBySlug, categoryCover, productsInCategory } from "@
 import { ProductExplorer } from "@/components/ProductExplorer";
 import { ProductImage } from "@/components/ProductImage";
 import { Breadcrumbs } from "@/components/Section";
+import { BackButton } from "@/components/BackButton";
 
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ slug: c.slug }));
@@ -31,6 +32,9 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   return (
     <>
       <Breadcrumbs items={[{ href: "/", label: "الرئيسية" }, { href: "/categories", label: "الأقسام" }, { label: category.name }]} />
+      <div className="mx-auto max-w-7xl px-4 mt-6">
+        <BackButton />
+      </div>
       <section className="mx-auto mt-4 max-w-7xl px-4">
         <div className="grid overflow-hidden rounded-3xl bg-gradient-to-l from-blue-800 to-blue-700 text-white sm:grid-cols-[1fr_220px]">
           <div className="p-7 sm:p-10">

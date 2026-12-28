@@ -5,6 +5,7 @@ import { useState } from "react";
 import { categoryBySlug, isInStock, maxQty, type Product } from "@/data/catalog";
 import { SITE, whatsappLink } from "@/lib/site";
 import { AddToCartButton } from "./AddToCartButton";
+import { BackButton } from "./BackButton";
 import { MinusIcon, PlusIcon, WhatsAppIcon, ZoomIcon, CheckIcon } from "./Icons";
 import { Lightbox } from "./Lightbox";
 import { PriceTag } from "./ProductCard";
